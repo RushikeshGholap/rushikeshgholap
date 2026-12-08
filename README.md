@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://rushikeshgholap.com/">
+  <a href="https://rushikeshgholap.com/#closing-cta-heading">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/argon-hero-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/argon-hero-light.svg">
-      <img alt="Rushikesh Gholap · Forward Deployed Engineer" src="./assets/argon-hero-dark.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/argon-hero-dark.webp" type="image/webp">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/argon-hero-light.webp" type="image/webp">
+      <img alt="Rushikesh Gholap · Forward Deployed Engineer" src="./assets/argon-hero-dark.webp" width="100%">
     </picture>
   </a>
 </div>
