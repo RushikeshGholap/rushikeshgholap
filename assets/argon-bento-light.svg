@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" fill="none">
+  <defs>
+    <linearGradient id="bento-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f4f7fb" />
+    </linearGradient>
+  </defs>
+  
+    <g transform="translate(2, 2)">
+      <rect width="592" height="134" rx="18" fill="url(#bento-card)" stroke="#dbe3ef" stroke-width="1.1" />
+      <text x="22" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#1d4ed8">01 · AGENTIC CONTROL PLANES &amp; MCP</text>
+      <text x="22" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#0f172a">Stateful Orchestration &amp; Governed Tooling</text>
+      <text x="22" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">Checkpointed LangGraph state machines, role-scoped JSON-RPC 2.0 MCP servers,</text>
+      <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">reversible WriteProposal staging, and persisted HITL diff/sign-off queues.</text>
+      
+      <g transform="translate(22, 98)">
+        <rect width="182" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">LangGraph Send/interrupt</text>
+      </g>
+      <g transform="translate(212, 98)">
+        <rect width="169" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">5 Zero-DML MCP Servers</text>
+      </g>
+      <g transform="translate(389, 98)">
+        <rect width="97" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">OTel FinOps</text>
+      </g>
+    </g>
+    <g transform="translate(606, 2)">
+      <rect width="592" height="134" rx="18" fill="url(#bento-card)" stroke="#dbe3ef" stroke-width="1.1" />
+      <text x="22" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#1d4ed8">02 · ACCESS-SCOPED HYBRID GRAPHRAG</text>
+      <text x="22" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#0f172a">Pre-Retrieval ACLs &amp; Multi-Hop Ranking</text>
+      <text x="22" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">PostgreSQL security-barrier tenant views &amp; Unity Catalog filters ahead of</text>
+      <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">halfvec HNSW, tsvector RRF, Neo4j 5 CSR PageRank, and Cross-Encoders.</text>
+      
+      <g transform="translate(22, 98)">
+        <rect width="129" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">3-Way RRF (k=60)</text>
+      </g>
+      <g transform="translate(159, 98)">
+        <rect width="142" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">Neo4j CSR PageRank</text>
+      </g>
+      <g transform="translate(309, 98)">
+        <rect width="116" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">85 pgTap Tests</text>
+      </g>
+    </g>
+    <g transform="translate(2, 146)">
+      <rect width="592" height="134" rx="18" fill="url(#bento-card)" stroke="#dbe3ef" stroke-width="1.1" />
+      <text x="22" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#1d4ed8">03 · VOICE, GPU INFERENCE &amp; DIFFUSION</text>
+      <text x="22" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#0f172a">Sub-Second Speech &amp; Quantized Serving</text>
+      <text x="22" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">Full-duplex 0.68s P95 SIP telephony (CTranslate2 Whisper + Neural2 TTS),</text>
+      <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">quantized vLLM with VRAM sleep/wake leases, and PyTorch latent diffusion.</text>
+      
+      <g transform="translate(22, 98)">
+        <rect width="136" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">L4 / A10G Whisper</text>
+      </g>
+      <g transform="translate(166, 98)">
+        <rect width="156" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">Local Quantized vLLM</text>
+      </g>
+      <g transform="translate(330, 98)">
+        <rect width="129" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">25ms ONNX GLiNER</text>
+      </g>
+    </g>
+    <g transform="translate(606, 146)">
+      <rect width="592" height="134" rx="18" fill="url(#bento-card)" stroke="#dbe3ef" stroke-width="1.1" />
+      <text x="22" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#1d4ed8">04 · APPLIED ML, RECSYS &amp; SPARK</text>
+      <text x="22" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#0f172a">Explainable Risk, Ranking &amp; Computer Vision</text>
+      <text x="22" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">Sub-15ms grouped TreeSHAP credit underwriting, 28-language MuRIL NLP,</text>
+      <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569">1M+ review SVD++ ranking, PySpark GraphFrames, and 2D-FFT forensics.</text>
+      
+      <g transform="translate(22, 98)">
+        <rect width="142" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">XGBoost + TreeSHAP</text>
+      </g>
+      <g transform="translate(172, 98)">
+        <rect width="149" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">PySpark GraphFrames</text>
+      </g>
+      <g transform="translate(329, 98)">
+        <rect width="103" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9" />
+        <circle cx="11" cy="12" r="2.6" fill="#1d4ed8" />
+        <text x="19" y="15.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#334155">SVD++ NDCG@K</text>
+      </g>
+    </g>
+</svg>

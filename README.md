@@ -1,36 +1,110 @@
-# Rushikesh Gholap
+<div align="center">
+  <a href="https://rushikeshgholap.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/argon-hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/argon-hero-light.svg">
+      <img alt="Rushikesh Gholap · Forward Deployed Engineer" src="./assets/argon-hero-dark.svg" width="100%">
+    </picture>
+  </a>
+</div>
 
-**Forward Deployed Engineer · Applied AI, ML Systems & Data Science**
-Dallas, TX · [rushikeshgholap.com](https://rushikeshgholap.com/) · [System Specifications](https://rushikeshgholap.com/projects/) · [LinkedIn](https://www.linkedin.com/in/rushikeshgholap) · [IEEE Xplore #10119420](https://ieeexplore.ieee.org/document/10119420) · `rushikeshgholap13@gmail.com`
+<p align="center">
+  <a href="https://rushikeshgholap.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg"><img alt="rushikeshgholap.com" src="./assets/pill-portfolio-dark.svg" height="31"></picture></a>
+  <a href="https://rushikeshgholap.com/projects/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-specs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-specs-light.svg"><img alt="11 System Specs" src="./assets/pill-specs-dark.svg" height="31"></picture></a>
+  <a href="https://rushikeshgholap.com/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-notes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-notes-light.svg"><img alt="ADRs & Notes" src="./assets/pill-notes-dark.svg" height="31"></picture></a>
+  <a href="https://www.linkedin.com/in/rushikeshgholap"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg"><img alt="LinkedIn" src="./assets/pill-linkedin-dark.svg" height="31"></picture></a>
+  <a href="https://ieeexplore.ieee.org/document/10119420"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-ieee-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-ieee-light.svg"><img alt="IEEE #10119420" src="./assets/pill-ieee-dark.svg" height="31"></picture></a>
+  <a href="mailto:rushikeshgholap13@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg"><img alt="Contact" src="./assets/pill-email-dark.svg" height="31"></picture></a>
+</p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/argon-bento-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/argon-bento-light.svg">
+  <img alt="Engineering Focus Domains" src="./assets/argon-bento-dark.svg" width="100%">
+</picture>
 
-### Engineering Profile
+### Systems & Open-Source Blueprints
 
-Forward Deployed Engineer with 6+ years architecting production multi-agent systems, hybrid GraphRAG platforms, low-latency ML inference services, and cloud infrastructure across regulated healthcare, banking, and enterprise operations. Owns engagements end-to-end from executive discovery and schema-first design through evaluation gating and production rollout on **GCP**, **AWS**, and **Databricks**, backed by a **B.E. in Computer Engineering** and an **M.S. in Data Science from Drexel University (3.97 / 4.00 GPA)**.
+<details>
+<summary><b>NativeBrain v3.0</b> · Multi-Tenant Agent Control Plane &amp; Hybrid GraphRAG &nbsp;<code>LangGraph · 5 MCP · Postgres RLS</code></summary>
 
-- **BioNTech SE (`Lead Forward Deployed Engineer (Data Scientist)`, `Jan 2026 – Present`)**: Partnered with clinical, HEOR, and regulatory leaders and mentored pod engineers to architect a modular **Healthcare GenAI** platform on `AWS` (`ECS`, `S3`, CI/CD) and `Databricks` (`Unity Catalog`) via `Terraform`, shipping `6` production applications in `10` months. Built an enterprise clinical and regulatory **RAG assistant** (`~3.0s P95` latency) on `Databricks Apps`, `Mosaic AI Vector Search`, and SQL `ai_query()` combining `Docling` table extraction, hybrid search, and agentic graph retrieval routed via `Mosaic AI Gateway` with automated LLM fallbacks, cost-per-request quotas, and citation gates; a **PySpark GraphFrames** deterministic US FDA / EU EMA and HEOR dependency simulator; and a checkpointed **LangGraph** and **Human-in-the-Loop (HITL)** control plane (`< 2 min` parallel 15+ section runtime, `Delta Lake` GxP lineage, `400`-case evaluation gate).
-- **Markytics (`Forward Deployed AI Engineer` `Sept 2024 – Jan 2025` · `Lead Data Scientist` `Aug 2020 – Aug 2023` · `Data Scientist` `May 2019 – Aug 2020`)**: Owned executive discovery and directed a `10–12` engineer AI, backend, and data pod (`25+` engineers coached) across banking, NBFC, utility, and telecom accounts, architecting the speech, `28`-language `Google MuRIL` collections, `Pinecone` fraud-escalation (`-28%` false negatives under a `2%` alert cap), and `PDB Bank` `105`-feature `XGBoost/LightGBM` + `< 15ms TreeSHAP` underwriting (`< 10 min` turnaround) engines productized into Markytics's **MarkOS** banking AI platform. Built a `0.68s P95` duplex SIP voice agent (`5x` concurrent channels per `24GB` GPU on `GCP L4` and `AWS A10G` with `CTranslate2 Whisper` and `Google Cloud Neural2` TTS), deployed `Adani Electricity` `OpenCV 2D-FFT` + CNN meter-tamper forensics (`91%` F1) and `Zukodo` `< 50ms P95` `CatBoost + Redis` personalization APIs, and returned to migrate legacy financial RAG and fraud pipelines into stateful multi-agent workflows across `LangChain`, `AWS (Bedrock, EKS, Redshift)`, and `GCP (Vertex AI, GKE, Cloud Run, GCS)` via `Terraform` and `Helm` (`-65% P95` latency across `500K+` daily financial events; `PyTorch WGAN-GP` synthetic tail-risk gates).
+<br/>
 
----
+```mermaid
+flowchart LR
+    In["Inbound Text"] --> PII["ONNX GLiNER + Luhn (<25ms PCI/PHI)"]
+    PII --> LG["LangGraph Control Plane"]
+    LG --> Views["7 Read-Only Postgres Views (halfvec + tsvector RRF · 85 pgTap)"]
+    LG --> PPR["Tenant-Sliced Neo4j 5 CSR PageRank (<180ms P95)"]
+    PPR -->|"UUID Re-Join"| Views
+    LG --> MCP["5 Zero-DML JSON-RPC 2.0 MCP Servers"]
+    MCP --> WP["22-Col WriteProposal + SSE Claim Guard"]
+```
 
-### Production & Open-Source System Specifications
+- **Database-Kernel Isolation:** `nb_ai_worker` runs under a `300ms` statement timeout with zero base-table grants, querying strictly through `7` `security_barrier = true` views verified by `85` `pgTap` SQL assertions.
+- **Governed MCP & Mutation Holdbacks:** Role-scoped `tools/list` discovery, SHA-256 JSON-Schema handshake pinning, reversible JSONB pre-image staging, and local quantized `vLLM` inference (`130` `pytest`, `477` `Vitest`, `85` `pgTap`).
+- **Blueprint:** [Architecture Specification](https://rushikeshgholap.com/projects/nativebrain-causal-graphrag/)
 
-| System | Domain | Architecture & Production Metrics | Blueprint / Code |
-| :--- | :--- | :--- | :--- |
-| **Healthcare GenAI Platform** | **FDE · Enterprise Agentic AI** | Modular `AWS ECS` + `Databricks Unity Catalog` platform (`Terraform`, `6` apps in `10` mos), `~3.0s P95` `Databricks Apps` & `Mosaic AI Gateway` RAG assistant, `PySpark GraphFrames` FDA/EMA & HEOR simulator, parallel `LangGraph` `HITL` control plane (`400`-case gate) | [System Spec](https://rushikeshgholap.com/projects/healthcare-genai-platform/) · [ADR](https://rushikeshgholap.com/work/healthcare-genai-platform/) |
-| **NativeBrain v3.0** (`July 2026 – Present`) | **FDE · Governed MCP & GraphRAG** | Self-hosted `LangGraph` multi-tenant control plane, `5` zero-DML JSON-RPC 2.0 `MCP` servers (role-scoped `tools/list` discovery, SHA-256 schema pinning, `WriteProposal` staging, SSE holdbacks), `PostgreSQL` (`halfvec(768)` HNSW + `ts_rank_cd` RRF behind `7` read-only `security_barrier` views, `85` `pgTap` tests), `Neo4j 5` CSR PageRank (`< 180ms P95`), `< 25ms` ONNX `GLiNER + Luhn` `PCI/PHI` firewall, local quantized `vLLM` (`692` tests) | [System Spec](https://rushikeshgholap.com/projects/nativebrain-causal-graphrag/) |
-| **FastChain** (`Sept 2025 – Dec 2025`) | **Applied AI · Claim Verification & FinOps** | Self-hosted `FastAPI` & `LangChain` engine fusing `pgvector`, `tsvector`, and `Neo4j` 2–3 hop graph evidence via 3-way RRF + Cross-Encoder reranking, `DSPy` atomic claim decomposition, bounded 2-hop span `NLI` loop (`4.5s` SLA circuit breaker with abstention), `OpenTelemetry` (`TTFT`, `tokens/sec`, `cost-per-request`) | [System Spec](https://rushikeshgholap.com/projects/factchain-mini/) · [ADR](https://rushikeshgholap.com/work/factchain-mini/) |
-| **Duplex SIP GPU Voice Agent** | **ML Systems · Real-Time Speech** | `0.68s P95` caller speech-end-to-response turnaround across `4` languages (`5x` SIP channels per `24GB` GPU on `GCP L4` & `AWS A10G`), `Asterisk ARI`, `Silero VAD` (`160ms` barge-in), `INT8/FP16 CTranslate2 Whisper`, `Redis` FSM, `Google Cloud Neural2` TTS | [System Spec](https://rushikeshgholap.com/projects/realtime-multilingual-voice-agent/) · [Field Notes](https://rushikeshgholap.com/work/markytics-team-leader/) |
-| **PDB Bank & PayMe FinTech ML** | **Data Science · Explainable Risk & NLP** | `105`-feature `XGBoost/LightGBM` credit underwriting (`< 10 min` SLA, `< 15ms` grouped `TreeSHAP`, degraded dual-bureau KYC) and `28`-language `Google MuRIL` collections + `Pinecone` fraud-escalation (`-28%` FN within `2%` alert cap) | [PDB Spec](https://rushikeshgholap.com/projects/pdb-bank-loan-onboarding/) · [PayMe Spec](https://rushikeshgholap.com/projects/pay-me-loan-management/) |
-| **Smart Local Guide** | **Data Science · Recommenders & SQL** | Hybrid venue recommender over `1M+ Google Local Reviews` in `PostgreSQL`, 3-stage SQL bot/burst denoising, Transformer aspect-sentiment calibration, `SVD++` collaborative ranking (`NDCG@K`, `MAP@K`) | [GitHub Repo](https://github.com/RushikeshGholap/Smart-Local-Guide) · [System Spec](https://rushikeshgholap.com/projects/smart-local-guide/) |
-| **DiffuNarrate & IEEE #10119420** | **Deep Learning & Time-Series Research** | `PyTorch` replication of Apple's NeurIPS 2023 PLANNER continuous latent language diffusion (`Transformer VAE` + cosine `DDPM` / `50`-step `DDIM`), plus peer-reviewed `IEEE Xplore #10119420` `NeuralProphet` substation load forecasting | [DiffuNarrate Spec](https://rushikeshgholap.com/projects/diffunarrate/) · [IEEE Paper](https://ieeexplore.ieee.org/document/10119420) |
+</details>
 
----
+<details>
+<summary><b>FastChain</b> · Corrective Claim-Verification &amp; OTel LLM FinOps Engine &nbsp;<code>FastAPI · 3-Way RRF · DSPy · NLI</code></summary>
 
-### Technical Stack Across Domains
+<br/>
 
-- **Cloud & Infrastructure:** GCP (`Vertex AI`, `GKE`, `GCS`, `Compute Engine`, `Cloud Neural2 TTS`), AWS (`ECS`, `EKS`, `Bedrock`, `S3`, `Lambda`, `RDS`, `VPC/IAM`), Databricks (`Apps`, `Mosaic AI Vector Search & Gateway`, `AI Functions`, `Spark GraphFrames`, `Unity Catalog`, `Delta Lake`), Terraform, Kubernetes (`Helm`), Docker, GitHub Actions
-- **Agentic AI & Evaluation:** LangGraph, LangChain, Model Context Protocol (`MCP Tool Discovery & JSON-RPC 2.0`), ReAct & Self-Reflection Loops, DSPy, PydanticAI, Human-in-the-Loop (`HITL`) Control Planes, Span-Level NLI Guardrails, ONNX GLiNER PCI/PHI Redaction, Contract-Driven Validation Gates, LLM Unit Economics (`TTFT`, `Tokens/sec`, `Cost/Request`)
-- **Data, Retrieval & Serving:** PostgreSQL (`pgvector HNSW`, `tsvector`, `RLS`, `pgTap`), Neo4j (`Cypher`, `CSR PageRank`), Pinecone, RRF, Cross-Encoder Reranking, PySpark, Docling, vLLM (`Quantized`), CTranslate2 Whisper, Redis
-- **Languages, Backend, ML & Data Science:** Python (`asyncio`, `FastAPI`, `Pydantic`, `PyTorch`, `Django`, `pytest`), TypeScript, React, Next.js, SQL, REST/SSE/WebSockets, OpenTelemetry, MLflow, Evidently, XGBoost, LightGBM, CatBoost, TreeSHAP, SVD++, OpenCV
+```mermaid
+flowchart LR
+    Q["Enterprise Query"] --> RRF["3-Way RRF (pgvector + tsvector + Neo4j 2-3 Hop)"]
+    RRF --> CE["Cross-Encoder Rerank"]
+    CE --> DSPy["DSPy Atomic Claim Decomposer"]
+    DSPy --> NLI["Span-Level NLI Gate (<=2 Hops · 4.5s Circuit Breaker)"]
+    NLI -->|"Entailed"| Out["Verified Response + OTel Spans"]
+    NLI -->|"Unentailed / SLA Cap"| Abs["Deterministic Abstention"]
+```
+
+- **Scale-Invariant Retrieval & Guardrails:** Fuses dense vector, lexical cover-density, and multi-hop entity-graph paths via `k=60` 3-way RRF before bounded `<= 2`-hop span-level NLI self-reflection.
+- **FinOps & Latency Telemetry:** Exports per-request `OpenTelemetry` stage traces capturing `TTFT`, `tokens/sec`, NLI retry hops, and `cost-per-request`.
+- **Blueprint:** [Architecture Specification](https://rushikeshgholap.com/projects/factchain-mini/) · [Engineering ADR](https://rushikeshgholap.com/work/factchain-mini/)
+
+</details>
+
+<details>
+<summary><b>Healthcare Lakehouse GenAI</b> · Clinical RAG, GraphFrames &amp; Parallel HITL &nbsp;<code>AWS · Databricks · PySpark</code></summary>
+
+<br/>
+
+- **Multi-Application Lakehouse Spine:** Reusable `Terraform`-provisioned `AWS ECS` + `Databricks Unity Catalog` ingestion, retrieval, and governance substrate powering `6` clinical and regulatory applications (`~3.0s P95` `Databricks Apps` & `Mosaic AI Vector Search` assistant routed via `Mosaic AI Gateway` fallbacks, cost-per-request quotas, and citation gates).
+- **Deterministic Simulation & GxP Sign-Off:** `PySpark GraphFrames` cross-jurisdictional `US FDA / EU EMA` and `HEOR` dependency graphs paired with parallel `15+` section `LangGraph` `Send()` / `interrupt()` clinician diff queues (`< 2 min` runtime, `Delta Lake` lineage, `400`-case evaluation gate).
+- **Blueprint:** [Architecture Specification](https://rushikeshgholap.com/projects/healthcare-genai-platform/) · [Engineering ADR](https://rushikeshgholap.com/work/healthcare-genai-platform/)
+
+</details>
+
+<details>
+<summary><b>0.68s Duplex Voice &amp; FinTech ML</b> · GPU Telephony, 28-Lang NLP &amp; Risk &nbsp;<code>GCP L4 · Whisper · TreeSHAP</code></summary>
+
+<br/>
+
+- **Full-Duplex Telephony Speech (`0.68s P95`):** `Asterisk ARI` RTP bridging + `160ms` `Silero VAD` barge-in debounce + `INT8/FP16 CTranslate2 Whisper` (`5x` concurrent channels per `24GB` `GCP L4` / `AWS A10G` GPU) + `Redis` dialogue FSM + streaming `Google Cloud Neural2` TTS.
+- **Explainable Credit, Multilingual NLP & Spectral CV:** `105`-feature `XGBoost/LightGBM` credit underwriting (`< 10 min` SLA, `< 15ms` grouped `TreeSHAP`), `28`-language `Google MuRIL` + `Pinecone` fraud-escalation (`-28%` false negatives under `2%` alert cap), `< 50ms P95` `CatBoost + Redis` personalization, and `91%` F1 `OpenCV 2D-FFT` Moire tamper forensics.
+- **Blueprints:** [Voice Agent Spec](https://rushikeshgholap.com/projects/realtime-multilingual-voice-agent/) · [Underwriting Spec](https://rushikeshgholap.com/projects/pdb-bank-loan-onboarding/) · [Multilingual NLP Spec](https://rushikeshgholap.com/projects/pay-me-loan-management/) · [2D-FFT CV Spec](https://rushikeshgholap.com/projects/adani-electricity-billing/)
+
+</details>
+
+<details>
+<summary><b>RecSys, Diffusion &amp; Forecasting</b> · 1M+ SVD++, PLANNER DDPM &amp; IEEE Paper &nbsp;<code>PyTorch · Spark · Postgres</code></summary>
+
+<br/>
+
+- **Smart Local Guide (`1M+` Google Local Reviews):** Partitioned `PostgreSQL` interaction graph, 3-stage SQL bot/burst denoising, Transformer aspect-sentiment calibration, and `SVD++` ranking (`NDCG@K`, `MAP@K`) · [GitHub Repo](https://github.com/RushikeshGholap/Smart-Local-Guide) · [System Spec](https://rushikeshgholap.com/projects/smart-local-guide/)
+- **DiffuNarrate (`PyTorch` Latent Diffusion):** Replication of Apple's NeurIPS 2023 PLANNER architecture pairing a warmup beta-annealed `Transformer VAE` with `1,000`-step cosine `DDPM` and `50`-step `DDIM` latent denoising · [System Spec](https://rushikeshgholap.com/projects/diffunarrate/)
+- **Distributed Spark & Nonlinear Signal Dynamics:** [PySpark Clinical ML Pipeline (`DSCI_632_Project`)](https://github.com/RushikeshGholap/DSCI_632_Project) · [Nonlinear Fractal & Lyapunov Time-Series (`FractalAnalysis`)](https://github.com/RushikeshGholap/FractalAnalysis) · [Peer-Reviewed IEEE Xplore `#10119420` Grid Load Forecasting](https://ieeexplore.ieee.org/document/10119420)
+
+</details>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/argon-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/argon-stack-light.svg">
+  <img alt="Technical Stack" src="./assets/argon-stack-dark.svg" width="100%">
+</picture>
